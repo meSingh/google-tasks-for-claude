@@ -1,8 +1,8 @@
 # Google Tasks for Claude, by Sidekick
 
-![Google Tasks for Claude, by Sidekick](https://heysidekick.app/img/badges/claude-plugin-banner.png)
+[![Google Tasks for Claude, by Sidekick](https://heysidekick.app/img/badges/claude-plugin-banner.png)](https://heysidekick.app/r/claude-plugin/)
 
-<p align="center"><a href="https://claude.ai/customize/plugins/id/041bffdf-9f84-4ee9-84d9-4a5b8f01df4e%40anthropic-plugin-directory?via=directory"><img src="https://heysidekick.app/img/badges/claude-plugin.svg" alt="Sidekick in the Claude Directory" height="40"></a></p>
+<p align="center"><a href="https://heysidekick.app/r/claude-plugin/"><img src="https://heysidekick.app/img/badges/claude-plugin.svg" alt="Sidekick in the Claude Directory" height="40"></a></p>
 
 Manage your Google Tasks by asking. Claude tells you what's overdue and what can wait, plans your week from what's due, and adds, reschedules and finishes tasks for you. Every change lands in Google Tasks straight away, so your to-do list stays the same on your phone, in Gmail and in Google Calendar.
 
