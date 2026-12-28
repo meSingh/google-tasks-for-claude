@@ -17,10 +17,14 @@ Manage your Google Tasks by asking. Claude tells you what's overdue and what can
 
 ## Your tasks stay yours
 
-Sidekick asks Google only for your tasks and your email address. Your tasks are held only briefly to answer you, never logged, and never used to train AI. Google Tasks has no bin, so a delete is shown to you first and only happens after you say yes.
+Sidekick asks Google only for your tasks and your email address. Your tasks are held only briefly to answer you, never logged, and never used to train AI. Google Tasks has no bin, so a delete is shown to you first and only happens after you say yes. The [privacy policy](https://heysidekick.app/privacy/) has the details.
 
 ## Plans
 
-Free forever with one Google account and one of its lists. Sidekick Premium, paid once, works with every list and every Google account.
+Free forever with one Google account and one of its lists. Sidekick Premium, paid once, works with every list and every Google account. See [what each plan includes](https://heysidekick.app/docs/ai/limits/).
+
+## Help
+
+Questions and problems go to [Sidekick support](https://heysidekick.app/support/). More about it on the [Sidekick website](https://heysidekick.app/google-tasks-for-ai/).
 
 Google Tasks is a trademark of Google LLC.
