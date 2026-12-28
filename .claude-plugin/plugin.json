@@ -1,7 +1,7 @@
 {
   "name": "sidekick",
   "displayName": "Sidekick for Google Tasks",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "description": "Ask Claude what's overdue, plan your week and tidy up your Google Tasks. Nothing is deleted until you've seen exactly what would go and said yes.",
   "author": {
     "name": "Sidekick",
@@ -9,7 +9,7 @@
     "url": "https://heysidekick.app/"
   },
   "homepage": "https://heysidekick.app/ai/",
-  "repository": "https://github.com/meSingh/sidekick-claude-plugin",
+  "repository": "https://github.com/meSingh/google-tasks-for-claude",
   "license": "MIT",
   "keywords": ["google-tasks", "tasks", "to-do", "productivity", "planning"],
   "icon": "./.claude-plugin/icon.png",
